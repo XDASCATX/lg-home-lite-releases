@@ -41,3 +41,5 @@ https://xdascatx.github.io/lg-home-lite-releases/?v=12345
 https://raw.githack.com/XDASCATX/lg-home-lite-releases/main/index.html
 
 intent://settings/#Intent;scheme=android-app;action=android.settings.SETTINGS;end
+
+location.href='app-settings:'
