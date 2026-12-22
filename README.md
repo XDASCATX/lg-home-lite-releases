@@ -32,3 +32,6 @@ LG Home Lite · Пакеты обновлений для webOS
 - [ ] Ничего не произошло
 - [ ] Ошибка
 - [ ] Открылось другое приложение
+
+
+https://xdascatx.github.io/lg-home-lite-releases/
