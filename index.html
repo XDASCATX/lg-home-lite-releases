@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Android Link Lab</title>
+<style>
+body{background:#15171b;color:#eee;font:16px Arial;padding:20px}
+h2{margin-top:28px;color:#8ab4f8}
+a{display:block;background:#292d35;color:white;
+padding:16px;margin:10px 0;border-radius:9px;
+text-decoration:none}
+small{display:block;color:#aaa;margin-top:6px}
+</style>
+</head>
+<body>
+<h1>Android Link Lab</h1>
+<p>Тест системных переходов Android</p>
+
+<h2>Системные настройки</h2>
+<a href="intent:#Intent;action=android.settings.SETTINGS;end">01 — Общие настройки</a>
+<a href="intent:#Intent;action=android.settings.APPLICATION_SETTINGS;end">02 — Настройки приложений</a>
+<a href="intent:#Intent;action=android.settings.MANAGE_ALL_APPLICATIONS_SETTINGS;end">03 — Все приложения</a>
+<a href="intent:#Intent;action=android.settings.STORAGE_SETTINGS;end">04 — Хранилище</a>
+<a href="intent:#Intent;action=android.settings.DEVELOPMENT_SETTINGS;end">05 — Разработчик</a>
+<a href="intent:#Intent;action=android.settings.DEVICE_INFO_SETTINGS;end">06 — О телефоне</a>
+
+<h2>Файлы и документы</h2>
+<a href="intent:#Intent;action=android.intent.action.OPEN_DOCUMENT;type=*/*;end">07 — Открыть документ</a>
+<a href="intent:#Intent;action=android.intent.action.GET_CONTENT;type=*/*;end">08 — Выбрать файл</a>
+<a href="intent:#Intent;action=android.intent.action.OPEN_DOCUMENT;type=application/vnd.android.package-archive;end">09 — Выбрать APK</a>
+<a href="intent:#Intent;action=android.intent.action.VIEW_DOWNLOADS;end">10 — Загрузки</a>
+
+<h2>Дополнительные проверки</h2>
+<a href="intent:#Intent;action=android.settings.MANAGE_APPLICATIONS_SETTINGS;end">11 — Управление приложениями</a>
+<a href="intent:#Intent;action=android.settings.WIRELESS_SETTINGS;end">12 — Беспроводные настройки</a>
+</body>
+</html>
