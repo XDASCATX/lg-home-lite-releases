@@ -35,3 +35,7 @@ LG Home Lite · Пакеты обновлений для webOS
 
 
 https://xdascatx.github.io/lg-home-lite-releases/
+
+https://xdascatx.github.io/lg-home-lite-releases/?v=12345
+
+https://raw.githack.com/XDASCATX/lg-home-lite-releases/main/index.html
